@@ -1,0 +1,7 @@
+[general]
+name=Set -9999 NoData ENVI
+description=Sets -9999 NoData value for ENVI raster layers without one
+version=1.0
+qgisMinimumVersion=3.0
+author=
+email=
